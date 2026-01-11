@@ -1,0 +1,7 @@
+names:
+- helmet
+- head
+nc: 2
+test: /content/drive/MyDrive/yolo_project/dataset/clean/images/test
+train: /content/drive/MyDrive/yolo_project/dataset/clean/images/train
+val: /content/drive/MyDrive/yolo_project/dataset/clean/images/val
